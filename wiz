@@ -1,0 +1,25 @@
+
+## Getting Started
+
+See the individual README files in `backend/` and `mobile/` directories for setup instructions.
+
+## Payment Methods
+
+1. **Direct Transfer** - Instant transfer to registered users
+2. **STK Push** - USSD-based payment (dial code and enter amount)
+3. **Bank Transfer** - Transfer to bank accounts
+4. **Card Payment** - Debit/Credit card payments
+
+## Installation
+
+### Prerequisites
+- Node.js v14+
+- MongoDB
+- Africastalking API key
+- Mobile development environment (React Native CLI or Flutter)
+
+### Backend Setup
+```bash
+cd backend
+npm install
+npm start
