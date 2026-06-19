@@ -1,0 +1,5 @@
+cd mobile
+npm install
+npx react-native run-android
+# or
+flutter run
