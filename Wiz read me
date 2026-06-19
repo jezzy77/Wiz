@@ -1,0 +1,22 @@
+# Whiz - Mobile Payment & Money Transfer App
+
+Whiz is a mobile payment and money transfer application similar to Tando.me, with support for STK Push payments and other payment options.
+
+## Features
+
+- **Mobile Money Transfer** - Send money to other users
+- **STK Push Payments** - USSD-based payment method for feature phones
+- **Payment Requests** - Request money from other users
+- **Transaction History** - View all transactions
+- **Wallet Management** - Manage your digital wallet
+- **User Authentication** - Secure login and registration
+
+## Technology Stack
+
+- **Frontend**: React Native / Flutter
+- **Backend**: Node.js with Express
+- **Database**: MongoDB
+- **Payment Integration**: Africastalking API (for STK Push)
+- **Authentication**: JWT
+
+## Project Structure
